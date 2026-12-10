@@ -249,6 +249,7 @@ export default function Site() {
             ))}
           </div>
           <p className="note"><VegMark /> {site.menuNote}</p>
+          <p className="menu-more"><a className="btn btn-saffron" href={`${basePath}/menu/`}>See the full menu with prices</a></p>
         </div>
       </section>
 

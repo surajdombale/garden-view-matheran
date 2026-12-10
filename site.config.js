@@ -122,6 +122,46 @@ export const site = {
     { cat: 3, name: 'Filter Coffee', desc: 'Strong and frothy' }, // CONFIRM
     { cat: 3, name: 'Matheran Chikki', desc: 'Jaggery and nut chikki, the local sweet to take home', tag: 'Local' }, // CONFIRM
   ],
+  // Full menu for the table-QR page (/menu/). Priced items are copied from the menu card photo
+  // (may be outdated: owner must confirm before cards go on tables). Items without a price come
+  // from the signboard or the brief (CONFIRM) and show "Ask".
+  fullMenu: [
+    { id: 'thali', cat: 'Thalis', items: [['Gujarati Thali'], ['Maharashtrian Thali'], ['Punjabi Thali']] },
+    { id: 'roti', cat: 'Roti & Paratha', items: [
+      ['Tawa Chapati', 20], ['Butter Chapati', 25], ['Tawa Paratha', 25], ['Butter Paratha (Tawa)', 35],
+      ['Alu Paratha', 120], ['Gobi Paratha', 120], ['Alu Gobi Paratha', 140], ['Palak Paratha', 120],
+      ['Mix Veg Stuff Paratha', 150], ['Paneer Paratha', 180], ['Cheese Paratha', 200],
+    ] },
+    { id: 'dal', cat: 'Dal Ke Rang', items: [
+      ['Plain Dal', 120], ['Butter Dal Fry', 140], ['Dal Hyderabadi', 150], ['Dal Tadka', 150],
+      ['Dal Kolhapuri', 150], ['Dal Banjara', 150], ['Dal Bukhara', 150],
+    ] },
+    { id: 'punjabi', cat: 'Punjabi Specials', items: [['Paneer Angara'], ['Paneer Bhurji'], ['Kaju Masala'], ['Tandoori Roti']] },
+    { id: 'rice', cat: 'Rice & Biryani', items: [
+      ['Steam Rice', 100], ['Jeera Rice', 120], ['Lemon Rice', 140], ['Tomato Rice', 150], ['Veg Pulav', 150],
+      ['Veg Biryani', 180], ['Shahi Pulav', 180], ['Dum Biryani', 220], ['Peas Kaju Pulav', 200], ['Tawa Pulav', 170],
+      ['Paneer Pulav', 200], ['Cheese Pulav', 260], ['Dal Khichdi', 150], ['Dal Khichdi Tadka', 160],
+    ] },
+    { id: 'soup', cat: 'Soups', items: [
+      ['Tomato Soup', 100], ['Sweet Corn Soup', 100], ['Manchow Soup', 100], ['Hot & Sour Soup', 100],
+      ['Veg Noodles Soup', 100], ['Veg Royal Soup', 100], ['Veg Sweet & Sour Soup', 100], ['Veg Clear Soup', 90],
+    ] },
+    { id: 'starters', cat: 'Chinese Starters', items: [
+      ['Veg Manchurian (Dry)', 150], ['Veg Manchurian (Gravy)', 170], ['Veg Schezwan', 150], ['Veg Crispy', 230],
+      ['Veg Hong Kong', 150], ['Veg Ginger', 150], ['Veg Garlic', 170], ['Veg Chilli', 150], ['Veg Singapore', 170],
+      ['Mushroom Chilly', 220], ['Mushroom Schezwan', 220], ['Veg Lollypop', 200], ['Paneer Manchurian', 240],
+      ['Paneer Chilly', 240], ['Paneer Schezwan', 240], ['Paneer Crispy', 250], ['Paneer 65', 240],
+      ['Soyabean Chilly', 200], ['Manchurian Schezwan', 200], ['Gobi Manchurian', 180],
+    ] },
+    { id: 'noodles', cat: 'Noodles, Rice & Chopsuey', items: [
+      ['Veg American Chopsuey', 170], ['Chinese Chopsuey', 160], ['Hakka Noodles', 160], ['Veg Fried Rice'],
+    ] },
+    { id: 'snacks', cat: 'Snacks & Fast Food', items: [
+      ['Pav Bhaji'], ['Chaat'], ['Grilled Sandwich'], ['Burger'], ['Pizza'], ['Kanda Bhajji'], ['Masala Papad'], ['South Indian Breakfast'],
+    ] },
+    { id: 'drinks', cat: 'Beverages & Sweets', items: [['Masala Chai'], ['Filter Coffee'], ['Matheran Chikki']] },
+  ],
+
   menuNote: 'Jain and no onion-garlic requests are welcome. Ask our staff for the full menu card. Prices may change.',
 
   // Gallery. `photo` is a key from photoSets.

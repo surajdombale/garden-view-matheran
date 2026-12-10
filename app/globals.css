@@ -244,3 +244,32 @@ footer{background:var(--forest-d) var(--jaali);color:#D5E2D2;padding:44px 0 30px
   .cg-word{right:6px;bottom:-24px}
   .about-pics{padding:0 0 44px 20px}
 }
+
+/* ---------- table-QR menu page (/menu/) ---------- */
+.mp{min-height:100vh;background:var(--cream)}
+.mp-wrap{max-width:760px;margin:0 auto;padding:0 16px}
+.mp-top{background:var(--forest) var(--jaali);color:#fff;padding:22px 0 18px;text-align:center}
+.mp-top .brand{align-items:center}
+.mp-top .b1{color:#fff;font-size:30px}
+.mp-top .b2{color:var(--glow)}
+.mp-script{font-family:var(--script);color:#fff;font-size:34px;margin-top:6px;line-height:1.1}
+.mp-bar{position:sticky;top:0;z-index:10;background:rgba(251,246,234,.97);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);padding:12px 0 10px}
+.mp-search{margin:0}
+.mp-cats{display:flex;gap:8px;overflow-x:auto;margin:10px -16px 0;padding:0 16px 4px;scrollbar-width:none}
+.mp-cats::-webkit-scrollbar{display:none}
+.mp-cats a{flex:none;border:1.6px solid var(--line);background:#fff;border-radius:999px;padding:7px 14px;font-weight:600;font-size:15px}
+.mp-cats a:active,.mp-cats a:hover{background:var(--forest);border-color:var(--forest);color:#fff}
+.mp-note{display:flex;gap:8px;align-items:center;font-weight:600;color:var(--forest-d);margin:18px 0 4px}
+.mp-sec{padding:18px 0 6px;scroll-margin-top:118px}
+.mp-sec h2{font-size:28px;color:var(--forest);padding-bottom:8px;border-bottom:2px dashed rgba(201,78,28,.35);margin-bottom:6px}
+.mp-sec ul{list-style:none}
+.mp-sec li{display:flex;align-items:baseline;gap:10px;padding:11px 0;border-bottom:1px solid rgba(23,37,28,.07);font-size:18px}
+.mp-sec li b{font-weight:600}
+.mp-sec .dots{flex:1;min-width:12px;border-bottom:2px dotted rgba(23,37,28,.25);transform:translateY(-5px)}
+.mp-sec .p{font-weight:700;color:var(--forest-d);white-space:nowrap}
+.mp-sec .p.ask{font-weight:600;color:var(--muted);font-size:15px}
+.mp-empty{padding:30px 0;text-align:center;color:var(--muted)}
+.mp-foot{text-align:center;color:var(--muted);font-size:15px;padding:26px 0 34px}
+.mp-footer{background:var(--forest-d);color:#D5E2D2;text-align:center;padding:26px 16px 30px;font-size:15.5px}
+.mp-footer a{color:#fff;font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.menu-more{text-align:center;margin-top:22px}
