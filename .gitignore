@@ -1,0 +1,10 @@
+node_modules
+.next
+out
+.env*
+
+# Pitch preview photos (screenshots from Google Maps): local preview only, never pushed.
+public/photos/
+
+# Private project notes, never pushed
+CLAUDE.md
