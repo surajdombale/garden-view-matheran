@@ -176,6 +176,22 @@ export const site = {
     { photo: 'chai', caption: 'Chai break' },
   ],
 
+  // Short summaries of Google reviews supplied by the user on 2026-12-10 (not quoted word for word).
+  // Named entries = individual reviewers; "Guest note" entries = themes from several reviews (no stars, no name).
+  // Before going live: check each one still matches the Google Maps listing.
+  reviews: {
+    script: 'Kind words',
+    title: 'What guests say',
+    intro: 'Short summaries of reviews guests have left on Google. Read them in full on Google Maps.',
+    items: [
+      { name: 'Jyotsna Mhatre', tag: 'Dinner', stars: 5, text: 'Visited twice and found the food delicious and super tasty.' },
+      { name: 'Anand Rajput', tag: 'Family dining', stars: 5, text: 'Surprised by the great vegetarian variety across Chinese, Punjabi, South Indian and Italian dishes. A great spot for family meals with friendly staff.' },
+      { name: 'Manali Mhatre', tag: 'Dining with friends', stars: 5, text: 'Enjoyed the ambiance and food with friends, and loved the calligraphy work done by artists.' },
+      { note: 'Pure veg & value', tag: 'Lunch / snacks', text: 'Guests appreciate the wide pure-veg selection, including paneer gravies, dal tadka and masala papad, at fair prices.' },
+      { note: 'Garden setting', tag: 'Dine-in', text: 'Visitors like the relaxed garden-side feel near N’lord’s Garden, and suggest coming a little before or after the peak lunch rush.' },
+    ],
+  },
+
   inquiry: {
     script: 'Plan your visit',
     title: 'Book a table or a group meal',

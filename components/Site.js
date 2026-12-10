@@ -151,6 +151,7 @@ export default function Site() {
             <li><a href="#about">Garden</a></li>
             <li><a href="#menu">Menu</a></li>
             <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#reviews">Reviews</a></li>
             <li><a href="#visit">Visit</a></li>
           </ul>
           <a className="btn btn-saffron sm" href="#inquire">Book a table</a>
@@ -264,6 +265,34 @@ export default function Site() {
               </button>
             ))}
           </div>
+        </div>
+      </section>
+
+      <section className="reviews" id="reviews">
+        <div className="wrap">
+          <Head script={site.reviews.script} title={site.reviews.title} center />
+          <p className="body rv-intro">{site.reviews.intro}</p>
+          <ul className="rv-list">
+            {site.reviews.items.map((r) => (
+              <li className={`rv reveal ${r.note ? 'rv-note' : ''}`} key={r.name || r.note}>
+                <div className="rv-top">
+                  {r.name
+                    ? <span className="rv-av" aria-hidden="true">{r.name[0]}</span>
+                    : <span className="rv-av note" aria-hidden="true"><I n="leaf" size={20} /></span>}
+                  <div>
+                    <b>{r.name || r.note}</b>
+                    <small>{r.name ? 'Google review' : 'Guest note · common theme'}</small>
+                  </div>
+                </div>
+                <div className="rv-meta">
+                  <span className="rv-tag">{r.tag}</span>
+                  {r.stars && <span className="rv-stars" role="img" aria-label={`Rated ${r.stars} out of 5`}>{'★'.repeat(r.stars)}</span>}
+                </div>
+                <p>{r.text}</p>
+              </li>
+            ))}
+          </ul>
+          <p className="rv-more"><a className="btn btn-line" href={site.mapsLink} {...ext}><I n="pin" /> Read all reviews on Google Maps</a></p>
         </div>
       </section>
 
